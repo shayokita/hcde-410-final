@@ -6,10 +6,26 @@ Course: HCDE 410
 Project Overview
 This project examines the relationship between TikTok video length and audience engagement. I compared engagement rates across short, medium and long videos to determine whether shorter videos tend to have higher engagament rates. I also examined likes, comments and shares individually.
 
+Videos were divided into three length categories:
+Short: Under 15 seconds
+Medium: 15–60 seconds
+Long: Over 60 seconds
+
+Research Questions:
+How does video duration relate to audience engagement rate among a sample of TikTok videos, comparing three length categories: under 15 seconds, 15–60 seconds, and over 60 seconds?
+
+How does TikTok video length relate to different types of audience engagement, and are shorter videos consistently associated with higher like, comment and share rates?
+
 Data Source
-I am going to use DataHive AI's TikTok Videos dataset which is a public sample of 2060 videos. It includes duration, views, likes, comments, shares and creator and posting details. I'll compare engagement rates by looking at likes, comments and shares relative to views across different video lengths. The dataset is licensed under CC BY-NC 4.0 for attributed, noncommercial use. Link: https://huggingface.co/datasets/datahiveai/Tiktok-Videos
-Cleaned dataset: 2,048 videos
-The dataset is loaded diretcly from Hugging Face when the notebook is run.
+The dataset used in this project is DataHive AI's TikTok Videos dataset, available through Hugging Face.
+
+Dataset: https://huggingface.co/datasets/datahiveai/Tiktok-Videos
+
+The dataset is licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+
+Dataset license: https://creativecommons.org/licenses/by-nc/4.0/
+
+The original dataset is not included in this repository to avoid unnecessary redistribution and respect the original data source and its licensing terms. The notebook loads the dataset directly from Hugging Face, and the .gitignore file prevents local CSV files from being accidentally uploaded.
 
 Main findings: 
 - Shorter videos had the highest median engagement rate at 10.007%
@@ -31,4 +47,4 @@ License:
 The original code in this repository is licensed under the MIT License. The TikTok dataset remains subject to its original CC BY-NC 4.0 license.
 
 AI Use Disclosure
-I used ChatGPT to help write and troubleshoot my Python code, as well as feedback on the organization and wording of my report. The final research decisions, analysis and conclusions reflect my own understanding of the project and its findings.
+I used ChatGPT to help write and troubleshoot my Python code, as well as feedback on the organization and wording of my report and creating my README file. The final research decisions, analysis and conclusions reflect my own understanding of the project and its findings.
